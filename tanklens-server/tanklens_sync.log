@@ -305,3 +305,12 @@
 2025-07-27 15:40:00,456 - __main__ - INFO - Successfully updated Firestore for device: DEV_012
 2025-07-27 15:40:00,456 - __main__ - INFO - Completed synchronization. Processed 1/1 devices successfully
 2025-07-27 15:40:00,456 - apscheduler.executors.default - INFO - Job "Sync tank data from RTDB to Firestore (trigger: cron[minute='*/10'], next run at: 2025-07-27 15:50:00 IST)" executed successfully
+2025-07-27 15:50:00,000 - apscheduler.executors.default - INFO - Running job "Sync tank data from RTDB to Firestore (trigger: cron[minute='*/10'], next run at: 2025-07-27 16:00:00 IST)" (scheduled at 2025-07-27 15:50:00+05:30)
+2025-07-27 15:50:00,001 - __main__ - INFO - Starting tank data synchronization
+2025-07-27 15:50:00,064 - __main__ - INFO - Found 1 devices with owner access
+2025-07-27 15:50:00,064 - __main__ - INFO - Processing device: DEV_012
+2025-07-27 15:50:00,380 - __main__ - INFO - Successfully updated Firestore for device: DEV_012
+2025-07-27 15:50:00,380 - __main__ - INFO - Completed synchronization. Processed 1/1 devices successfully
+2025-07-27 15:50:00,380 - apscheduler.executors.default - INFO - Job "Sync tank data from RTDB to Firestore (trigger: cron[minute='*/10'], next run at: 2025-07-27 16:00:00 IST)" executed successfully
+2025-07-27 15:52:31,094 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2025-07-27 15:52:31,095 - __main__ - INFO - Scheduler shut down. Exiting application.
